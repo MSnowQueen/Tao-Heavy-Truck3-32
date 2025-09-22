@@ -1,0 +1,89 @@
+
+[
+  {
+    "_id": "1",
+    "vehicle_id": "TRK001",
+    "brand_model": "解放J6P 420马力 6×4牵引车",
+    "registration_year": 2020,
+    "mileage": 15.8,
+    "price": 28.5,
+    "city": "山东济南",
+    "images": [
+      "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=300&fit=crop"
+    ],
+    "seller_id": "seller_001",
+    "payment_status": "已支付",
+    "publish_time": 1695360000000,
+    "createdAt": 1695360000000,
+    "updatedAt": 1695360000000
+  },
+  {
+    "_id": "2",
+    "vehicle_id": "TRK002",
+    "brand_model": "东风天龙 480马力 6×4牵引车",
+    "registration_year": 2021,
+    "mileage": 12.3,
+    "price": 32.8,
+    "city": "江苏南京",
+    "images": [
+      "https://images.unsplash.com/photo-1565073629496-7459c3e9f75f?w=400&h=300&fit=crop"
+    ],
+    "seller_id": "seller_002",
+    "payment_status": "已支付",
+    "publish_time": 1695446400000,
+    "createdAt": 1695446400000,
+    "updatedAt": 1695446400000
+  },
+  {
+    "_id": "3",
+    "vehicle_id": "TRK003",
+    "brand_model": "重汽豪沃 540马力 6×4牵引车",
+    "registration_year": 2022,
+    "mileage": 8.5,
+    "price": 38.2,
+    "city": "河北石家庄",
+    "images": [
+      "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=300&fit=crop"
+    ],
+    "seller_id": "seller_003",
+    "payment_status": "已支付",
+    "publish_time": 1695532800000,
+    "createdAt": 1695532800000,
+    "updatedAt": 1695532800000
+  },
+  {
+    "_id": "4",
+    "vehicle_id": "TRK004",
+    "brand_model": "陕汽德龙 550马力 6×4牵引车",
+    "registration_year": 2021,
+    "mileage": 10.5,
+    "price": 35.6,
+    "city": "河南郑州",
+    "images": [
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=400&h=300&fit=crop"
+    ],
+    "seller_id": "seller_004",
+    "payment_status": "已支付",
+    "publish_time": 1695619200000,
+    "createdAt": 1695619200000,
+    "updatedAt": 1695619200000
+  },
+  {
+    "_id": "5",
+    "vehicle_id": "TRK005",
+    "brand_model": "福田欧曼 460马力 6×4牵引车",
+    "registration_year": 2020,
+    "mileage": 18.2,
+    "price": 26.8,
+    "city": "安徽合肥",
+    "images": [
+      "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=300&fit=crop"
+    ],
+    "seller_id": "seller_005",
+    "payment_status": "已支付",
+    "publish_time": 1695705600000,
+    "createdAt": 1695705600000,
+    "updatedAt": 1695705600000
+  }
+]
+  

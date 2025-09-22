@@ -1,0 +1,62 @@
+
+{
+  "name": "vehicle",
+  "title": "车辆信息",
+  "schemas": [
+    {
+      "name": "vehicle_id",
+      "title": "车辆ID",
+      "type": "String"
+    },
+    {
+      "name": "brand_model",
+      "title": "品牌型号",
+      "type": "String"
+    },
+    {
+      "name": "registration_year",
+      "title": "上牌年份",
+      "type": "Number"
+    },
+    {
+      "name": "mileage",
+      "title": "行驶里程(万公里)",
+      "type": "Number"
+    },
+    {
+      "name": "price",
+      "title": "售价(万元)",
+      "type": "Number"
+    },
+    {
+      "name": "city",
+      "title": "所在城市",
+      "type": "String"
+    },
+    {
+      "name": "images",
+      "title": "车辆图片",
+      "type": "Array",
+      "items": {
+        "type": "Image"
+      }
+    },
+    {
+      "name": "seller_id",
+      "title": "卖家ID",
+      "type": "String"
+    },
+    {
+      "name": "payment_status",
+      "title": "支付状态",
+      "type": "String"
+    },
+    {
+      "name": "publish_time",
+      "title": "发布时间",
+      "type": "DateTime",
+      "format": "timestamp-ms"
+    }
+  ]
+}
+  

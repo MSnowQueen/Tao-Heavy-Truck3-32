@@ -1,0 +1,59 @@
+
+[
+  {
+    "_id": "user_001",
+    "user_id": "wx_user_001",
+    "avatar": "https://via.placeholder.com/100",
+    "nickname": "微信用户",
+    "phone": "138****8888",
+    "registration_time": 1695360000000,
+    "phone_authorized": true,
+    "createdAt": 1695360000000,
+    "updatedAt": 1695360000000
+  },
+  {
+    "_id": "user_002",
+    "user_id": "wx_user_002",
+    "avatar": "https://via.placeholder.com/100",
+    "nickname": "卡车司机",
+    "phone": "139****9999",
+    "registration_time": 1695446400000,
+    "phone_authorized": true,
+    "createdAt": 1695446400000,
+    "updatedAt": 1695446400000
+  },
+  {
+    "_id": "user_003",
+    "user_id": "wx_user_003",
+    "avatar": "https://via.placeholder.com/100",
+    "nickname": "物流老板",
+    "phone": "137****7777",
+    "registration_time": 1695532800000,
+    "phone_authorized": true,
+    "createdAt": 1695532800000,
+    "updatedAt": 1695532800000
+  },
+  {
+    "_id": "user_004",
+    "user_id": "wx_user_004",
+    "avatar": "https://via.placeholder.com/100",
+    "nickname": "运输公司",
+    "phone": "136****6666",
+    "registration_time": 1695619200000,
+    "phone_authorized": true,
+    "createdAt": 1695619200000,
+    "updatedAt": 1695619200000
+  },
+  {
+    "_id": "user_005",
+    "user_id": "wx_user_005",
+    "avatar": "https://via.placeholder.com/100",
+    "nickname": "货车司机",
+    "phone": "135****5555",
+    "registration_time": 1695705600000,
+    "phone_authorized": false,
+    "createdAt": 1695705600000,
+    "updatedAt": 1695705600000
+  }
+]
+  

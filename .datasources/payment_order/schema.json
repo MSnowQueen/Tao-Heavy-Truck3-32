@@ -1,0 +1,55 @@
+
+{
+  "name": "payment_order",
+  "title": "支付订单",
+  "schemas": [
+    {
+      "name": "order_id",
+      "title": "订单ID",
+      "type": "String"
+    },
+    {
+      "name": "user_id",
+      "title": "用户ID",
+      "type": "String"
+    },
+    {
+      "name": "vehicle_id",
+      "title": "车辆ID",
+      "type": "String"
+    },
+    {
+      "name": "order_type",
+      "title": "订单类型",
+      "type": "String"
+    },
+    {
+      "name": "amount",
+      "title": "支付金额(元)",
+      "type": "Number"
+    },
+    {
+      "name": "payment_status",
+      "title": "支付状态",
+      "type": "String"
+    },
+    {
+      "name": "created_time",
+      "title": "创建时间",
+      "type": "DateTime",
+      "format": "timestamp-ms"
+    },
+    {
+      "name": "payment_time",
+      "title": "支付时间",
+      "type": "DateTime",
+      "format": "timestamp-ms"
+    },
+    {
+      "name": "wx_order_no",
+      "title": "微信订单号",
+      "type": "String"
+    }
+  ]
+}
+  

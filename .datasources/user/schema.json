@@ -1,0 +1,39 @@
+
+{
+  "name": "user",
+  "title": "用户信息",
+  "schemas": [
+    {
+      "name": "user_id",
+      "title": "用户ID",
+      "type": "String"
+    },
+    {
+      "name": "avatar",
+      "title": "微信头像",
+      "type": "Image"
+    },
+    {
+      "name": "nickname",
+      "title": "微信昵称",
+      "type": "String"
+    },
+    {
+      "name": "phone",
+      "title": "手机号",
+      "type": "String"
+    },
+    {
+      "name": "registration_time",
+      "title": "注册时间",
+      "type": "DateTime",
+      "format": "timestamp-ms"
+    },
+    {
+      "name": "phone_authorized",
+      "title": "是否已授权手机号",
+      "type": "Boolean"
+    }
+  ]
+}
+  
